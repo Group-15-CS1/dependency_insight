@@ -1,0 +1,14 @@
+{
+  "name": "sample-node-app",
+  "version": "1.0.0",
+  "description": "Sample Node.js manifest for DependencyInsight Module 1",
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "~1.6.8",
+    "dotenv": ">=16.4.5"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.57.0"
+  }
+}

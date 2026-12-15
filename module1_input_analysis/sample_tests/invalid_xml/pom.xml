@@ -1,0 +1,7 @@
+<project>
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>4.13.2</version>
+        <!-- Missing closing </dependency>, </dependencies>, and </project> tags -->
